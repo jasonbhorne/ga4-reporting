@@ -1,6 +1,6 @@
 # GA4 Reporting
 
-A Python template for pulling Google Analytics 4 data via the GA4 Data API. Generates a formatted console report comparing the current month to the prior month.
+A ready-to-run Python template that replaces manual GA4 dashboard clicks with a single command. Pulls traffic, content, source, geography, and device data via the GA4 Data API and generates a month-over-month comparison report in seconds.
 
 ## Reports Generated
 
